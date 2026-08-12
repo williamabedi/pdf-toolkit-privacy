@@ -1,0 +1,6 @@
+# GitHub Pages builds index.md into a styled page with this theme, so there is
+# no HTML to write or maintain. Settings -> Pages -> Deploy from branch.
+theme: jekyll-theme-minimal
+title: PDF Toolkit
+description: Privacy policy
+show_downloads: false
